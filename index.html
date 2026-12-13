@@ -160,6 +160,11 @@
         .project-card ul { color: #b9b9cf; font-size: .88rem; padding-left: 18px; flex-grow: 1; margin-bottom: 16px; }
         .project-card li { margin-bottom: 6px; }
 
+        /* Current project: full width, so it leads the section */
+        .project-card.current { grid-column: 1 / -1; }
+        .project-card.current .label { color: rgb(130, 130, 245); }
+        .project-card.current h3 { font-size: 1.3rem; }
+
         /* ---------- CERTIFICATIONS ---------- */
         .cert-grid {
             display: grid;
@@ -328,7 +333,7 @@
                     <h3>AI / ML &amp; Data</h3>
                     <div class="tags">
                         <span class="tag">Python</span><span class="tag">Currently Learning</span>
-                        
+
                     </div>
                 </div>
                 <div class="skill-card">
@@ -376,7 +381,7 @@
                         <li>Collaborated in a team on real-world application development with responsive design.</li>
                     </ul>
                 </div>
-                
+
             </div>
         </section>
 
@@ -387,6 +392,24 @@
             <span class="text-gray">Things I have built</span>
             <h1>Projects</h1>
             <div class="projects-grid">
+
+                <div class="project-card current">
+                    <span class="label">Current Project · Team of 5 · Full-Stack</span>
+                    <h3>ClubSlot — Sports Club &amp; Pitch Booking Platform</h3>
+                    <ul>
+                        <li>Product Owner of a 5-person Agile team at Maynooth University, building a booking platform where players, guests, coaches and club staff book pitches, classes and equipment.</li>
+                        <li>Built the whole booking stream: live pitch availability, player bookings, guest holds confirmed by email code, cancellations with a 24-hour rule, and penalties for repeated no-shows.</li>
+                        <li>Prevented double-booking under concurrent requests using locked database transactions and a unique per-hour constraint, proven by multi-threaded race tests.</li>
+                        <li>Added coordinator invitations, pitch closures and an append-only audit log; every API change is checked against a signed OpenAPI contract, with 800+ tests at 96% coverage.</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">Python</span><span class="tag">Flask</span>
+                        <span class="tag">SQLite</span><span class="tag">Vue 3</span>
+                        <span class="tag">Tailwind CSS</span><span class="tag">OpenAPI</span>
+                        <span class="tag">pytest</span><span class="tag">Playwright</span>
+                        <span class="tag">GitLab CI</span><span class="tag">Scrum</span>
+                    </div>
+                </div>
 
                 <div class="project-card">
                     <span class="label">Major Project · AI</span>
